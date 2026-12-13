@@ -2,7 +2,7 @@ import asyncio
 from rplidarc1.scanner import RPLidar
 
 
-PORTA = "/dev/ttyUSB0"
+PORTA = "/dev/ttyUSB1"
 BAUDRATE = 460800
 
 
