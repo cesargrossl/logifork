@@ -9,7 +9,7 @@ from gpiozero import Motor
 # CONFIGURACOES
 # ==================================================
 
-VELOCIDADE = 0.90
+VELOCIDADE = 1.00
 
 INVERTER_M1 = False
 INVERTER_M2 = False
